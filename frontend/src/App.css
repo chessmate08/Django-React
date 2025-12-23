@@ -1,0 +1,63 @@
+#root {
+   
+   margin: 0 auto;
+   padding: 2rem;
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-around;
+   align-items: center;
+   width: 80%
+}
+
+.logo {
+   width: 30%;
+   padding: 1.5em;
+   will-change: filter;
+   transition: filter 300ms;
+}
+
+.logo:hover {
+   filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+   filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+   from {
+      transform: rotate(0deg);
+   }
+
+   to {
+      transform: rotate(360deg);
+   }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+   .logo {
+      animation: logo-spin infinite 20s linear;
+   }
+}
+
+td {
+   flex-direction: row;
+   
+
+   border: 1px solid white;
+
+}
+
+#root div {
+   width: 100%;
+   display: flex;
+   justify-content: space-between;
+}
+table {
+   width: 100%
+}
+table thead {
+   font-size: large;
+   font-weight: bold;
+}
